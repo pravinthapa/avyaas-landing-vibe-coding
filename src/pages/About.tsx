@@ -51,11 +51,11 @@ const About = () => {
   ];
 
   return (
-    <div className="pt-16">
-      <section className="bg-gradient-to-br from-purple-50 via-white to-blue-50 py-20">
+    <div className="pt-6">
+      <section className=" from-purple-50 via-white to-blue-50 py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center animate-fade-in">
-            <h1 className="text-5xl font-bold mb-6">About Avyaas</h1>
+            <h1 className="text-5xl font-bold mb-2">About Avyaas</h1>
             <p className="text-xl text-gray-600 leading-relaxed">
               We're on a mission to transform education and empower millions of learners worldwide 
               with the skills they need to succeed in the digital age.
@@ -64,9 +64,9 @@ const About = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+      <section className=" bg-white">
+        <div className="container mx-auto  px-4">
+          <div className="grid md:grid-cols-2 mx-20 gap-12 items-center">
             <div className="animate-fade-in">
               <h2 className="text-4xl font-bold mb-6">Our Story</h2>
               <p className="text-gray-600 mb-4 leading-relaxed">
@@ -97,7 +97,7 @@ const About = () => {
 
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid mx-20 md:grid-cols-3 gap-8">
             {values.map((value, index) => (
               <div
                 key={index}
@@ -140,7 +140,7 @@ const About = () => {
             <h2 className="text-4xl font-bold mb-4">Meet Our Team</h2>
             <p className="text-xl text-gray-600">Passionate educators and innovators</p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 mx-20 lg:grid-cols-4 gap-8">
             {team.map((member, index) => (
               <div
                 key={index}
@@ -162,8 +162,8 @@ const About = () => {
           </div>
         </div>
       </section>
-
-      <section className="py-20 bg-gradient-to-br from-primary to-purple-600 text-white">
+{/* 
+      <section className="py-20 bg-primary mb-10 text-white">
         <div className="container mx-auto px-4 text-center animate-fade-in">
           <h2 className="text-4xl font-bold mb-4">Join Our Journey</h2>
           <p className="text-xl mb-8 opacity-90">Be part of the education revolution</p>
@@ -171,12 +171,12 @@ const About = () => {
             <Button size="lg" className="bg-white text-primary hover:bg-gray-100">
               Start Learning
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+            <Button size="lg"  className="border-white text-white bg-white/10">
               Become an Instructor
             </Button>
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 };

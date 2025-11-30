@@ -1,11 +1,14 @@
 import {
-  
   TwitterIcon,
   InstagramIcon,
   LinkedinIcon,
   YoutubeIcon,
   Facebook,
 } from "lucide-react";
+import logo from "../assets/logo.png";
+import {motion} from "framer-motion"
+import image from "../assets/app-removebg-preview.png"
+import image2 from "../assets/google_play.png"
 
 const Footer = () => {
   return (
@@ -13,18 +16,45 @@ const Footer = () => {
       <div className="max-w-container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div>
-            <h3 className="text-h3 font-bold mb-4">EduLearn</h3>
+            <img
+              src={logo}
+              alt="EduLearn Logo"
+              className="h-20 w-auto mb-4 invert brightness-0"
+            />{" "}
             <p className="text-body mb-6 leading-relaxed opacity-90">
               Empowering learners worldwide with quality education and expert
               guidance to achieve their goals.
             </p>
             <div className="flex gap-4">
-              <button className="bg-primary-foreground/10 text-primary-foreground px-4 py-2 rounded-md hover:bg-primary-foreground/20 transition-colors text-caption">
-                App Store
-              </button>
-              <button className="bg-primary-foreground/10 text-primary-foreground px-4 py-2 rounded-md hover:bg-primary-foreground/20 transition-colors text-caption">
-                Google Play
-              </button>
+              <div className="flex flex-row gap-4">
+                <motion.button
+                  className="bg-white border  text-primary-foreground px-4 py-2 rounded-xl  transition-all duration-200 cursor-pointer  hover:shadow-primary/50 group"
+                  whileHover={{ scale: 1.05, y: -5 }}
+                  whileTap={{ scale: 0.95 }}
+                >
+                  <div className="flex items-center gap-3">
+                    <img
+                      src={image}
+                      alt="App Logo"
+                      className="h-10 object-contain"
+                    />
+                  </div>
+                </motion.button>
+
+                <motion.button
+                  className="bg-white border text-secondary-foreground px-4 py-2 rounded-xl transition-all duration-200 cursor-pointer hover:shadow-secondary/50 group"
+                  whileHover={{ scale: 1.05, y: -5 }}
+                  whileTap={{ scale: 0.95 }}
+                >
+                  <div className="flex items-center gap-3">
+                    <img
+                      src={image2}
+                      alt="Google Play"
+                      className="h-10  object-contain"
+                    />
+                  </div>
+                </motion.button>
+              </div>
             </div>
           </div>
 
@@ -136,7 +166,7 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <p className="text-body opacity-90">
-              © 2024 EduLearn. All rights reserved.
+              © 2025 EduLearn. All rights reserved.
             </p>
             <div className="flex gap-6">
               <a

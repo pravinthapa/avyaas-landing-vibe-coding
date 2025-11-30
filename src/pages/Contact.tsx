@@ -19,8 +19,8 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Visit Us',
-      details: ['123 Learning Street', 'Bangalore, Karnataka 560001'],
-      description: 'India',
+      details: [ 'New Baneshwor'],
+      description: 'Nepal',
     },
     {
       icon: Clock,
@@ -32,28 +32,28 @@ const Contact = () => {
 
   const offices = [
     {
-      city: 'Bangalore',
-      address: '123 Learning Street, Koramangala, Bangalore 560001',
+      city: 'Kathmandu',
+      address: 'New Baneshwor',
       image: 'https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&h=300&fit=crop',
     },
     {
-      city: 'Mumbai',
-      address: '456 Education Avenue, Andheri, Mumbai 400053',
+      city: 'Kathmandu',
+      address: 'New Baneshwor',
       image: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=400&h=300&fit=crop',
     },
     {
-      city: 'Delhi',
-      address: '789 Knowledge Road, Connaught Place, New Delhi 110001',
+      city: 'Kathmandu',
+      address: 'New Baneshwor',
       image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=400&h=300&fit=crop',
     },
   ];
 
   return (
     <div className="pt-16">
-      <section className="bg-gradient-to-br from-purple-50 via-white to-blue-50 py-20">
+      <section className=" from-purple-50 via-white to-blue-50 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h1 className="text-5xl font-bold mb-6">Get in Touch</h1>
+            <h1 className="text-5xl font-bold mb-2">Get in Touch</h1>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
             </p>
@@ -61,9 +61,9 @@ const Contact = () => {
         </div>
       </section>
 
-      <section className="py-12 bg-white">
+      <section className=" bg-white">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+          <div className="grid mx-20 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
             {contactInfo.map((info, index) => (
               <div
                 key={index}
@@ -83,7 +83,7 @@ const Contact = () => {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-12  mx-20">
             <div className="animate-fade-in">
               <h2 className="text-3xl font-bold mb-6">Send Us a Message</h2>
               <form className="space-y-6">
@@ -235,7 +235,7 @@ const Contact = () => {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-primary to-purple-600 rounded-2xl p-12 text-white text-center animate-fade-in">
+            <div className="bg-primary  rounded-2xl p-12 text-white text-center animate-fade-in">
               <h2 className="text-4xl font-bold mb-4">Ready to Start Learning?</h2>
               <p className="text-xl mb-8 opacity-90">
                 Join thousands of students already learning on Avyaas

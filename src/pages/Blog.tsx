@@ -81,11 +81,11 @@ const Blog = () => {
   ];
 
   return (
-    <div className="pt-16">
+    <div className="pt-4">
       <section className="bg-gradient-to-br from-purple-50 via-white to-blue-50 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h1 className="text-5xl font-bold mb-6">Avyaas Blog</h1>
+            <h1 className="text-5xl font-bold mb-2">Avyaas Blog</h1>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Insights, tips, and stories to help you learn better and achieve your goals
             </p>
@@ -93,10 +93,10 @@ const Blog = () => {
         </div>
       </section>
 
-      <section className="py-12 bg-white">
+      <section className=" bg-white">
         <div className="container mx-auto px-4">
-          <div className="bg-white rounded-2xl overflow-hidden shadow-xl animate-fade-in hover:shadow-2xl transition-shadow">
-            <div className="grid md:grid-cols-2 gap-0">
+          <div className="bg-white mx-20 rounded-2xl overflow-hidden shadow-xl animate-fade-in hover:shadow-2xl transition-shadow">
+            <div className="grid  md:grid-cols-2 gap-0">
               <div className="relative overflow-hidden group">
                 <img
                   src={featuredPost.image}
@@ -109,7 +109,7 @@ const Blog = () => {
                   </span>
                 </div>
               </div>
-              <div className="p-8 md:p-12 flex flex-col justify-center">
+              <div className="p-8 md:p-12 mx-20 flex flex-col justify-center">
                 <span className="text-primary font-semibold mb-3">{featuredPost.category}</span>
                 <h2 className="text-3xl font-bold mb-4 hover:text-primary transition-colors cursor-pointer">
                   {featuredPost.title}
@@ -139,9 +139,9 @@ const Blog = () => {
         </div>
       </section>
 
-      <section className="py-12 bg-gray-50">
+      <section className="py-12 mx-20 bg-gray-50">
         <div className="container mx-auto px-4">
-          <div className="flex flex-wrap gap-3 mb-12 justify-center">
+          <div className="flex  flex-wrap gap-3 mb-12 justify-center">
             {categories.map((category, index) => (
               <button
                 key={index}
@@ -204,7 +204,7 @@ const Blog = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-gradient-to-br from-primary to-purple-600 text-white">
+      {/* <section className="py-20 bg-primary text-white">
         <div className="container mx-auto px-4 text-center animate-fade-in">
           <h2 className="text-4xl font-bold mb-4">Stay Updated</h2>
           <p className="text-xl mb-8 opacity-90">Subscribe to our newsletter for the latest insights</p>
@@ -219,7 +219,7 @@ const Blog = () => {
             </Button>
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 };

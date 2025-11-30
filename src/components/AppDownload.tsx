@@ -79,7 +79,7 @@ const AppDownload = () => {
 
             <div className="flex flex-wrap gap-4">
               <motion.button
-                className="bg-primary text-primary-foreground px-4 py-2 rounded-xl hover:bg-primary/90 transition-all duration-200 cursor-pointer shadow-lg hover:shadow-primary/50 group"
+                className="bg-white border  text-primary-foreground px-4 py-2 rounded-xl  transition-all duration-200 cursor-pointer  hover:shadow-primary/50 group"
                 whileHover={{ scale: 1.05, y: -5 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -93,7 +93,7 @@ const AppDownload = () => {
               </motion.button>
 
               <motion.button
-                className="bg-secondary text-secondary-foreground px-4 py-2 rounded-xl hover:bg-secondary/90 transition-all duration-200 cursor-pointer shadow-lg hover:shadow-secondary/50 group"
+                className="bg-white border text-secondary-foreground px-4 py-2 rounded-xl transition-all duration-200 cursor-pointer hover:shadow-secondary/50 group"
                 whileHover={{ scale: 1.05, y: -5 }}
                 whileTap={{ scale: 0.95 }}
               >

@@ -31,7 +31,6 @@ const features = [
 const FeatureHighlights = () => {
   const cardsRef = useRef<HTMLDivElement>(null);
 
-  // DEFAULT active = first card
   const [activeCard, setActiveCard] = useState<number>(1);
 
   useEffect(() => {
@@ -99,10 +98,8 @@ const FeatureHighlights = () => {
                 className={`feature-card p-10 from-white to-muted/30 border-2 rounded-3xl h-full group relative overflow-hidden
                   ${isActive ? 'border-primary' : 'border-border hover:border-primary'}`}
                 
-                // hover गर्दा active card change हुन्छ
                 onMouseEnter={() => setActiveCard(feature.id)}
 
-                // hover हटेपछि फेरि default (1) मा फर्किन्छ
                 onMouseLeave={() => setActiveCard(1)}
               >
                 <motion.div

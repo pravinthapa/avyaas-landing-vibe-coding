@@ -89,14 +89,14 @@ const Pricing = () => {
       <section className="bg-gradient-to-br from-purple-50 via-white to-blue-50 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h1 className="text-5xl font-bold mb-6">Simple, Transparent Pricing</h1>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
+            <h1 className="text-5xl font-bold mb-2">Simple, Transparent Pricing</h1>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-4">
               Choose the perfect plan for your learning journey
             </p>
             <div className="inline-flex items-center gap-4 bg-white p-2 rounded-full shadow-md">
               <button
                 onClick={() => setIsAnnual(false)}
-                className={`px-6 py-2 rounded-full transition-all ${
+                className={`px-6 py-2 cursor-pointer rounded-full transition-all ${
                   !isAnnual ? 'bg-primary text-white' : 'text-gray-700'
                 }`}
               >
@@ -104,12 +104,12 @@ const Pricing = () => {
               </button>
               <button
                 onClick={() => setIsAnnual(true)}
-                className={`px-6 py-2 rounded-full transition-all ${
+                className={`px-6 py-2 cursor-pointer rounded-full transition-all ${
                   isAnnual ? 'bg-primary text-white' : 'text-gray-700'
                 }`}
               >
                 Annual
-                <span className="ml-2 text-xs bg-green-500 text-white px-2 py-1 rounded-full">
+                <span className="ml-2 text-xs bg-primary text-white px-2 py-1 rounded-full">
                   Save 17%
                 </span>
               </button>
@@ -118,7 +118,7 @@ const Pricing = () => {
         </div>
       </section>
 
-      <section className="py-12 bg-white">
+      <section className=" bg-white">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {plans.map((plan, index) => (
@@ -208,7 +208,7 @@ const Pricing = () => {
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto bg-gradient-to-br from-primary to-purple-600 rounded-2xl p-12 text-white text-center animate-fade-in">
+          <div className="max-w-4xl mx-auto bg-primary rounded-2xl p-12 text-white text-center animate-fade-in">
             <h2 className="text-4xl font-bold mb-4">Still Have Questions?</h2>
             <p className="text-xl mb-8 opacity-90">
               Our team is here to help you choose the right plan
@@ -217,7 +217,7 @@ const Pricing = () => {
               <Button size="lg" className="bg-white text-primary hover:bg-gray-100">
                 Contact Sales
               </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+              <Button size="lg" variant="outline" className="border-white text-black hover:bg-white/10">
                 Schedule a Demo
               </Button>
             </div>
