@@ -1,26 +1,24 @@
-import { Routes, Route, BrowserRouter } from "react-router-dom";
-import Layout from "./components/Layout";
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Blog from "./pages/Blog";
-import Pricing from "./pages/Pricing";
-import Contact from "./pages/Contact";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HomePage } from "@/pages/HomePage";
+import { BlogPage } from "@/pages/BlogPage";
+import { PlansPage } from "@/pages/PlansPage";
+import { ContactPage } from "@/pages/ContactPage";
+import { LoginPage } from "@/pages/LoginPage";
+import { SignupPage } from "@/pages/SignupPage";
+import { FacultyPage } from "@/pages/FacultyPage";
 
-function App() {
+export const App = () => {
   return (
-    <BrowserRouter>
+    <Router>
       <Routes>
-        <Route path="/" element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path="about" element={<About />} />
-          <Route path="blog" element={<Blog />} />
-          <Route path="pricing" element={<Pricing />} />
-          <Route path="contact" element={<Contact />} />
-          <Route path="login " element={<Contact />} />
-        </Route>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/plans" element={<PlansPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/signup" element={<SignupPage />} />
+        <Route path="/faculty" element={<FacultyPage />} />
       </Routes>
-    </BrowserRouter>
+    </Router>
   );
-}
-
-export default App;
+};
